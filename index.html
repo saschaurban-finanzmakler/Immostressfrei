@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>immostressfrei – Kapitalanlage-Immobilie ohne Verwaltungsstress</title>
+<meta name="description" content="Kapitalanlage-Immobilie ohne Verwaltungsstress. Ehrlich erklärt, mit Chancen und Risiken. Kostenloses Online-Erstgespräch mit Sascha Urban, bundesweit.">
+<style>
+/* VOICE: ruhig, ehrlich, aufgeräumt – wie die Hauptseite (Apple-Stil), aber eigene Marke
+   IDEA: ein Dach über allem – du investierst, darunter läuft der Rest
+   PICTURE: Sascha im Foto unter dem Terrakotta-Dach, Liegestuhl-Marke
+   COLOUR+TYPE: Weiß/Hellgrau, Anthrazit, Terrakotta als einziger Akzent, Salbei sparsam; Systemschrift wie die Hauptseite
+   LAYOUT: zentrierter Hero, dann Bänder: Problem, stressfrei konkret, ehrlich, Ablauf, über mich, Termin, FAQ */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141519);--bg2:light-dark(#f5f5f7,#1c1d23);--card:light-dark(#ffffff,#22232a);--ink:light-dark(#1b1c22,#f3eee4);--ink2:light-dark(#55565e,#b9b5ad);--ink3:light-dark(#86868b,#8d8a85);--line:light-dark(rgba(0,0,0,.09),rgba(255,255,255,.1));--terra:#d9693a;--terra2:light-dark(#c45a2d,#ef8a5c);--sage:#8fb37f;--f:-apple-system,BlinkMacSystemFont,"SF Pro Display","Inter","Segoe UI",Roboto,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--f);-webkit-font-smoothing:antialiased;letter-spacing:-.01em;overflow-x:clip}
+h1,h2,h3{margin:0;letter-spacing:-.025em;line-height:1.06;text-wrap:balance}p{margin:0}a{color:inherit}
+.wrap{max-width:1000px;margin:0 auto}.sec{padding:84px 20px}.gray{background:var(--bg2)}
+.kick{font-size:.92rem;font-weight:600;color:var(--terra2);margin:0 0 8px}.sec h2{font-size:clamp(2rem,6vw,3.2rem);font-weight:700}
+.lead{font-size:clamp(1.05rem,2.4vw,1.25rem);color:var(--ink2);line-height:1.45;margin-top:14px;max-width:640px}
+.btn{display:inline-block;font-weight:600;font-size:1.02rem;color:#fff;background:var(--terra);border-radius:980px;padding:14px 26px;text-decoration:none;box-shadow:0 10px 26px -12px rgba(217,105,58,.7);transition:transform .2s,background .2s}.btn:hover{background:#c45a2d}.btn:active{transform:scale(.97)}
+.lnk{font-weight:500;font-size:1.02rem;color:var(--terra2);text-decoration:none}.lnk:hover{text-decoration:underline}
+:focus-visible{outline:2px solid var(--terra);outline-offset:3px;border-radius:8px}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .8s cubic-bezier(.2,.8,.2,1) var(--d,0s),transform .8s cubic-bezier(.2,.8,.2,1) var(--d,0s)}.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:20;background:light-dark(rgba(255,255,255,.75),rgba(20,21,25,.75));backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid var(--line)}
+.nav-in{max-width:1000px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-size:1.02rem;letter-spacing:-.02em}
+.logo svg{width:40px;height:30px;flex:none}.logo b{font-weight:700}.logo span{font-weight:400}
+.pill{font-size:.84rem;font-weight:600;color:#fff;background:var(--terra);border-radius:980px;padding:8px 15px;text-decoration:none;white-space:nowrap}
+</style>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="mark" viewBox="120 210 840 620">
+    <path d="M150 560 L540 230 L930 560 L540 290 Z" fill="var(--terra)"/>
+    <path d="M200 760 C330 712 470 708 600 735 C720 758 810 748 880 728 C810 762 700 782 580 768 C450 752 330 742 200 760 Z" fill="var(--sage)"/>
+    <g transform="translate(262 418) scale(2.15)" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M232 50 L168 128 L108 106 L96 140"/><path d="M168 128 L182 140"/>
+      <path d="M205 52 L150 100 L95 70 L40 118 L22 118"/><path d="M205 52 L198 20 L222 18"/>
+      <circle cx="226" cy="32" r="14" fill="currentColor" stroke="none"/>
+    </g>
+  </symbol>
+</svg>
+<header class="nav">
+  <div class="nav-in">
+    <a class="logo" href="#top" aria-label="immostressfrei Startseite"><svg><use href="#mark"/></svg><span>immo<b>stressfrei</b></span></a>
+    <a class="pill" href="#termin">Erstgespräch buchen</a>
+  </div>
+</header>
+
+<style>
+.hlogo{margin:0 auto 34px}.hlogo img{display:block;width:min(80%,360px);height:auto;margin:0 auto;border-radius:28px;box-shadow:0 24px 50px -28px rgba(0,0,0,.55)}
+.hero{text-align:center;padding:60px 20px 72px;overflow:hidden}
+.eye{font-size:.9rem;font-weight:600;color:var(--ink3);margin-bottom:14px}
+.hero h1{font-size:clamp(2.7rem,9vw,5rem);font-weight:700;line-height:1.02}
+.grad{font-size:clamp(1.9rem,6vw,3.4rem);font-weight:700;letter-spacing:-.025em;line-height:1.08;margin-top:6px;background:linear-gradient(90deg,#d9693a,#e8a05f 55%,#8fb37f);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .lead{margin:20px auto 0;max-width:600px}
+.ctas{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:14px 26px;margin-top:30px}
+.facts{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 10px;margin-top:22px}
+.facts span{font-size:.86rem;font-weight:600;padding:7px 14px;border-radius:980px;background:var(--bg2);color:var(--ink2);white-space:nowrap}
+.facts span::before{content:"✓ ";color:var(--sage)}
+.himg{position:relative;max-width:440px;margin:40px auto 0}
+.roof{position:absolute;left:-6%;right:-6%;top:0;height:46%;z-index:2;pointer-events:none}
+.himg img{position:relative;z-index:1;display:block;width:78%;height:auto;margin:0 auto;border-radius:26px;box-shadow:0 30px 60px -30px rgba(0,0,0,.4)}
+.glow{position:absolute;left:6%;right:6%;top:20%;bottom:6%;border-radius:50%;background:radial-gradient(circle at 50% 40%,rgba(217,105,58,.22),rgba(143,179,127,.16) 45%,transparent 70%);filter:blur(12px)}
+</style>
+<main id="top">
+<section class="hero">
+  <div class="hlogo rv"><img src="img/logo-immostressfrei.webp" alt="immostressfrei Logo" width="720" height="557"></div>
+  <h1 class="rv" style="--d:0.43s">Immobilie?</h1>
+  <p class="grad rv" style="--d:0.51s">Dann bitte stressfrei.</p>
+  <p class="lead rv" style="--d:0.57s">Du investierst in eine vermietete Wohnung. Vermietung, Hausverwaltung und Instandhaltung laufen über ein Konzept – nicht über deinen Feierabend. Ehrlich erklärt, mit Chancen und Risiken.</p>
+  <div class="ctas rv" style="--d:0.63s">
+    <a class="btn" href="#termin">Kostenloses Erstgespräch buchen</a>
+    <a class="lnk" href="#konzept">So funktioniert's ›</a>
+  </div>
+  <div class="facts rv" style="--d:0.69s"><span>15 Min. am Telefon</span><span>Kostenlos &amp; unverbindlich</span><span>Bundesweit</span></div>
+  <div class="himg rv" style="--d:0.75s">
+    <div class="glow"></div>
+    <img src="img/sascha-hero.webp" alt="Sascha Urban, Berater für Kapitalanlage-Immobilien" width="1000" height="1499">
+  </div>
+</section>
+
+<style>
+.tiles{display:grid;gap:16px;margin-top:36px}@media(min-width:760px){.tiles{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.tile{background:var(--card);border-radius:24px;padding:26px 22px;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.ic{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:light-dark(#fbeee7,#3a2a22);color:var(--terra2);margin-bottom:16px}
+.ic svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.tile h3{font-size:1.3rem;font-weight:700;margin-bottom:8px}.tile p{color:var(--ink2);line-height:1.45}
+.turn{margin-top:30px;font-size:clamp(1.15rem,2.6vw,1.4rem);font-weight:600;max-width:680px}
+.turn em{font-style:normal;color:var(--terra2)}
+</style>
+<section class="sec gray">
+  <div class="wrap">
+    <p class="kick rv">Das kennt fast jeder</p>
+    <h2 class="rv">Investieren? Gerne.<br>Aber wer kümmert sich um den Rest?</h2>
+    <p class="lead rv">Eine vermietete Wohnung kann ein solider Baustein für dein Vermögen sein. Was viele abschreckt, ist nicht das Geld – es ist die Arbeit drumherum.</p>
+    <style>
+.seg{display:inline-flex;margin-top:30px;padding:4px;border-radius:980px;background:var(--card);box-shadow:0 2px 12px rgba(0,0,0,.05)}
+.seg button{font:inherit;font-weight:600;font-size:.95rem;border:0;background:none;color:var(--ink2);padding:10px 18px;border-radius:980px;cursor:pointer;min-height:44px}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.dia{position:relative;width:min(100%,520px);aspect-ratio:1/1;margin:22px auto 0}
+.dia svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.dia line{stroke:var(--terra);stroke-width:2;stroke-dasharray:5 5;transition:stroke .5s,opacity .5s}
+.dia.ok line{stroke:var(--sage);stroke-dasharray:none}
+.dia .me-line{opacity:0}.dia.ok .me-line{opacity:1}
+.chip{position:absolute;transform:translate(-50%,-50%);width:max-content;max-width:124px;text-align:center;font-size:.86rem;font-weight:600;line-height:1.25;padding:9px 12px;border-radius:14px;background:var(--card);box-shadow:0 4px 14px -6px rgba(0,0,0,.18);border:1.5px solid var(--terra);transition:border-color .5s}
+.dia.ok .chip{border-color:var(--sage)}
+.hub{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:29%;aspect-ratio:1/1;border-radius:50%;display:grid;place-items:center;text-align:center;padding:8px;background:var(--terra);color:#fff;box-shadow:0 0 0 10px rgba(217,105,58,.15);transition:background .5s,box-shadow .5s}
+.hub b{display:block;font-size:clamp(1rem,3.6vw,1.35rem);letter-spacing:-.02em;line-height:1.1}
+.hub small{display:block;font-size:clamp(.68rem,2.2vw,.8rem);opacity:.9;margin-top:4px}
+.dia.ok .hub{background:var(--ink);color:var(--bg);box-shadow:0 0 0 10px rgba(143,179,127,.18)}
+.you{position:absolute;left:50%;top:93%;transform:translate(-50%,-50%) scale(.85);opacity:0;display:flex;align-items:center;gap:8px;padding:8px 14px;border-radius:980px;background:var(--card);border:1.5px solid var(--sage);font-weight:700;font-size:.9rem;white-space:nowrap;transition:opacity .5s,transform .5s}
+.you svg{position:static;width:30px;height:22px}
+.dia.ok .you{opacity:1;transform:translate(-50%,-50%) scale(1)}
+.dcap{text-align:center;max-width:520px;margin:18px auto 0;font-weight:600;font-size:1.05rem;min-height:3em}
+.dcap span{color:var(--ink2);font-weight:400;display:block;font-size:.95rem;margin-top:2px}
+</style>
+<div class="rv" style="text-align:center">
+  <div class="seg" role="group" aria-label="Ansicht wählen">
+    <button type="button" id="m-self" aria-pressed="true">Selbst verwalten</button>
+    <button type="button" id="m-kon" aria-pressed="false">Mit Konzept</button>
+  </div>
+</div>
+<div class="dia rv" id="dia">
+  <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+    <line x1="50" y1="16" x2="50" y2="50" vector-effect="non-scaling-stroke"/>
+    <line x1="80.8" y1="35.6" x2="50" y2="50" vector-effect="non-scaling-stroke"/>
+    <line x1="77.9" y1="69.5" x2="50" y2="50" vector-effect="non-scaling-stroke"/>
+    <line x1="22.1" y1="69.5" x2="50" y2="50" vector-effect="non-scaling-stroke"/>
+    <line x1="19.2" y1="35.6" x2="50" y2="50" vector-effect="non-scaling-stroke"/>
+    <line class="me-line" x1="50" y1="50" x2="50" y2="91" vector-effect="non-scaling-stroke"/>
+  </svg>
+  <span class="chip" style="left:50%;top:16%">Mieter finden</span>
+  <span class="chip" style="left:80.8%;top:35.6%">Nebenkosten&shy;abrechnung</span>
+  <span class="chip" style="left:77.9%;top:69.5%">Reparaturen &amp; Handwerker</span>
+  <span class="chip" style="left:22.1%;top:69.5%">Eigentümer&shy;versammlung</span>
+  <span class="chip" style="left:19.2%;top:35.6%">Anrufe von Mietern</span>
+  <div class="hub" id="hub"><div><b id="hub-t">Du</b><small id="hub-s">kümmerst dich um alles</small></div></div>
+  <div class="you"><svg aria-hidden="true"><use href="#mark"/></svg>Du: Mietausschüttung &amp; App</div>
+</div>
+<p class="dcap" id="dcap" aria-live="polite">Fünf Baustellen, eine Person: du.<span>So sieht eine vermietete Wohnung aus, wenn du sie selbst verwaltest.</span></p>
+<script>
+{
+  const d=document.getElementById('dia'),a=document.getElementById('m-self'),b=document.getElementById('m-kon');
+  const t=document.getElementById('hub-t'),s=document.getElementById('hub-s'),c=document.getElementById('dcap');
+  const set=ok=>{
+    d.classList.toggle('ok',ok);a.setAttribute('aria-pressed',!ok);b.setAttribute('aria-pressed',ok);
+    t.textContent=ok?'Verwaltung':'Du';s.textContent=ok?'Domicil, im eigenen Haus':'kümmerst dich um alles';
+    c.innerHTML=ok?'Die Verwaltung übernimmt alle fünf.<span>Bei dir kommt an: die Mietausschüttung und der Überblick per App.</span>':'Fünf Baustellen, eine Person: du.<span>So sieht eine vermietete Wohnung aus, wenn du sie selbst verwaltest.</span>';
+  };
+  a.addEventListener('click',()=>set(false));b.addEventListener('click',()=>set(true));set(true);
+}
+</script>
+
+    <p class="turn rv" style="text-align:center;margin-inline:auto">Bei einer Konzeptimmobilie übernimmt das ein eingespieltes Team. <em>Du bleibst Eigentümer – nur ohne den Verwaltungsstress.</em> <a class="lnk" href="#konzept">Wie das funktioniert ›</a></p>
+  </div>
+</section>
+
+<style>
+.partner{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;margin-top:26px;padding:16px 22px;border-radius:20px;background:#fff;width:fit-content;max-width:100%;box-shadow:0 2px 12px rgba(0,0,0,.05)}
+.partner .tr{display:flex;align-items:center;gap:10px;font-weight:700;color:#1b1c22;font-size:1.02rem}
+.partner .tr img{height:30px;width:auto}
+.partner .x{color:#86868b;font-size:1.1rem}
+.partner .dm{height:38px;width:auto;display:block}
+.partner small{flex-basis:100%;color:#6e6e73;font-size:.84rem}
+.cl{display:grid;gap:16px;margin-top:34px}@media(min-width:760px){.cl{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(min-width:1000px){.cl{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.cl .tile{position:relative;padding-top:58px}
+.cl .no{position:absolute;top:22px;left:22px;font-size:.8rem;font-weight:700;color:var(--terra2)}
+.cl ul{margin:10px 0 0;padding-left:18px;color:var(--ink2);display:grid;gap:4px;font-size:.95rem}
+.hand{margin-top:22px;border-radius:24px;padding:24px;background:var(--ink);color:var(--bg)}
+.hand b{display:block;font-size:1.2rem;margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{font-size:.9rem;font-weight:600;padding:8px 14px;border-radius:980px;background:light-dark(rgba(255,255,255,.1),rgba(0,0,0,.08));white-space:nowrap}
+.chips span::before{content:"✓ ";color:#ef8a5c}
+.wheel{position:relative;width:min(100%,460px);aspect-ratio:1/1;margin:8px auto 0}
+.wheel svg{position:absolute;inset:0;width:100%;height:100%}
+.wheel path{fill:none;stroke-width:12;stroke-linecap:butt}
+.wc-c{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:28%;aspect-ratio:1/1;border-radius:50%;display:grid;place-items:center;text-align:center;background:var(--bg);color:var(--ink)}
+.wc-c b{font-size:clamp(.78rem,2.6vw,1rem);line-height:1.15;letter-spacing:-.01em}
+.wl{position:absolute;transform:translate(-50%,-50%);display:flex;align-items:center;gap:6px;width:max-content;max-width:118px;font-size:.82rem;font-weight:600;line-height:1.2;padding:7px 10px;border-radius:12px;background:var(--bg);color:var(--ink);box-shadow:0 4px 14px -6px rgba(0,0,0,.25)}
+.wl i{flex:none;width:9px;height:9px;border-radius:50%}
+.wheel.rv path{stroke-dasharray:40;stroke-dashoffset:40;transition:stroke-dashoffset .9s cubic-bezier(.2,.8,.2,1)}
+.wheel.rv.in path{stroke-dashoffset:0}
+.kpi2{text-align:center;margin-top:14px;font-size:.88rem;color:light-dark(#b9b5ad,#55565e)}
+.kpi2 b{color:var(--bg)}
+.kpi{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:16px;font-size:.88rem;color:light-dark(#b9b5ad,#55565e)}
+.kpi b{color:var(--bg)}
+</style>
+<section class="sec" id="konzept">
+  <div class="wrap">
+    <p class="kick rv">Das Konzept dahinter</p>
+    <h2 class="rv">Beratung von mir.<br>Immobilie und Verwaltung von Domicil.</h2>
+    <p class="lead rv">Ich arbeite mit der Domicil Real Estate Group zusammen. Domicil kauft ganze Wohnanlagen, modernisiert sie und verwaltet sie selbst. Du kaufst eine einzelne Wohnung darin – und musst dich um nichts davon kümmern.</p>
+    <div class="partner rv">
+      <span class="tr"><img src="img/trinity-symbol-blau.png" alt="" width="200" height="184">Trinity Finanz</span>
+      <span class="x" aria-hidden="true">×</span>
+      <img class="dm" src="img/domicil-logo.png" alt="Domicil Real Estate Group" width="424" height="112">
+      <small>Deine Beratung und Begleitung: Sascha Urban, Trinity Finanz. Objekt, Verwaltung und Mietpool: Domicil.</small>
+    </div>
+    <div class="cl">
+      <div class="tile rv"><span class="no">1 · Lage</span><h3>Der Standort zuerst</h3><p>Jeder Standort wird vor dem Kauf genau geprüft.</p><ul><li>Makro- und Mikrolage</li><li>Arbeitsmarkt und Pendler</li><li>Bevölkerung und Wohnungsbedarf</li></ul></div>
+      <div class="tile rv" style="--d:.06s"><span class="no">2 · Gebäude</span><h3>Unabhängig geprüft</h3><p>Domicil kauft das ganze Gebäude, nicht einzelne Wohnungen.</p><ul><li>TÜV-Baugutachten von außen</li><li>Modernisierung nach Gutachten</li><li>Rücklage von Anfang an aufgefüllt</li></ul></div>
+      <div class="tile rv" style="--d:.12s"><span class="no">3 · Mieter</span><h3>Miete abgesichert</h3><p>Alle Mieten der Anlage fließen in einen gemeinsamen Mietpool.</p><ul><li>Geförderter Mietpool</li><li>Professionelle Mieterauswahl</li><li>Renovierung bei Mieterwechsel</li></ul></div>
+      <div class="tile rv" style="--d:.18s"><span class="no">4 · Verwaltung</span><h3>Alles im eigenen Haus</h3><p>Keine Fremdverwaltung, keine Drittanbieter.</p><ul><li>WEG- und Mietverwaltung</li><li>Neuvermietung und Abrechnung</li><li>Technik und Rechtsabteilung</li></ul></div>
+    </div>
+    <div class="hand rv">
+            <div class="wheel rv" aria-label="Leistungen von Domicil aus einer Hand: Eigene Hausverwaltung, Finanzierungsexperten, Rechtsabteilung, Eigentümer-App, Hilfe beim Papierkram, Hilfe beim Verkauf">
+        <svg viewBox="0 0 100 100" aria-hidden="true"><path class="seg0" d="M39.33 30.76 A22 22 0 0 1 60.67 30.76" stroke="#d9693a"/><path class="seg1" d="M61.33 31.14 A22 22 0 0 1 72.00 49.62" stroke="#e3884f"/><path class="seg2" d="M72.00 50.38 A22 22 0 0 1 61.33 68.86" stroke="#e8a05f"/><path class="seg3" d="M60.67 69.24 A22 22 0 0 1 39.33 69.24" stroke="#c9b27a"/><path class="seg4" d="M38.67 68.86 A22 22 0 0 1 28.00 50.38" stroke="#a8c69a"/><path class="seg5" d="M28.00 49.62 A22 22 0 0 1 38.67 31.14" stroke="#8fb37f"/></svg>
+        <div class="wc-c"><b>Alles aus<br>einer Hand</b></div>
+        <span class="wl" style="left:50.0%;top:12.0%"><i style="background:#d9693a"></i>Eigene Hausverwaltung</span><span class="wl" style="left:82.9%;top:31.0%"><i style="background:#e3884f"></i>Finanzierungs&shy;experten</span><span class="wl" style="left:82.9%;top:69.0%"><i style="background:#e8a05f"></i>Rechts&shy;abteilung</span><span class="wl" style="left:50.0%;top:88.0%"><i style="background:#c9b27a"></i>Eigentümer-App</span><span class="wl" style="left:17.1%;top:69.0%"><i style="background:#a8c69a"></i>Hilfe beim Papierkram</span><span class="wl" style="left:17.1%;top:31.0%"><i style="background:#8fb37f"></i>Hilfe beim Verkauf</span>
+      </div>
+      <p class="kpi2">Domicil: gegründet <b>2009</b> · <b>München &amp; Augsburg</b> · rund <b>125 Mitarbeiter</b> (Stand Ende 2024)</p>
+    </div>
+  </div>
+</section>
+
+
+<style>
+.steps{list-style:none;margin:40px 0 0;padding:0;position:relative;display:grid;gap:30px;max-width:660px;--fill:0}
+.steps::before,.steps::after{content:"";position:absolute;left:21px;top:22px;bottom:22px;width:2px;border-radius:2px}
+.steps::before{background:var(--line)}.steps::after{background:linear-gradient(var(--terra),var(--sage));transform-origin:top;transform:scaleY(var(--fill))}
+.steps li{display:flex;gap:18px;align-items:flex-start;position:relative;z-index:1}
+.n{width:44px;height:44px;border-radius:50%;flex:none;display:grid;place-items:center;font-weight:700;color:var(--ink3);background:var(--bg);border:2px solid var(--line);transition:all .4s}
+.steps li.on .n{color:#fff;background:var(--terra);border-color:var(--terra);box-shadow:0 0 0 6px rgba(217,105,58,.14)}
+.steps b{display:block;font-size:1.2rem;margin:9px 0 4px;letter-spacing:-.015em}.steps p{color:var(--ink2);line-height:1.45}
+</style>
+<section class="sec gray" id="ablauf">
+  <div class="wrap">
+    <p class="kick rv">So läuft's ab</p>
+    <h2 class="rv">Vom ersten Gespräch<br>bis zur laufenden Immobilie.</h2>
+    <ol class="steps" id="steps">
+      <li class="rv"><span class="n">1</span><div><b>Telefonisches Erstgespräch</b><p>15 Minuten, ich rufe dich zum gebuchten Termin an. Was hast du vor, passt das Thema zu dir? Ganz ohne Verpflichtung.</p></div></li>
+      <li class="rv"><span class="n">2</span><div><b>Passende Objekte ansehen</b><p>Wir schauen uns mehrere Objekte an: Lage, Gebäude, Zustand, Mieten.</p></div></li>
+      <li class="rv"><span class="n">3</span><div><b>Zahlen, Daten, Fakten</b><p>Wie setzt sich der Kaufpreis zusammen, was kostet dich die Wohnung im Monat? Alle Annahmen offen auf dem Tisch.</p></div></li>
+      <li class="rv"><span class="n">4</span><div><b>Wohnung reservieren</b><p>Wenn alles passt, reservierst du deine Wohnung. Erst dann geht es weiter.</p></div></li>
+      <li class="rv"><span class="n">5</span><div><b>Finanzierung klären</b><p>Mit den Finanzierungsexperten von Domicil und deiner Bank, in Ruhe und mit langer Zinssicherheit.</p></div></li>
+      <li class="rv"><span class="n">6</span><div><b>Notartermin</b><p>Hier erwirbst du die Wohnung rechtlich. Ich bereite dich darauf vor.</p></div></li>
+      <li class="rv"><span class="n">7</span><div><b>Der Papierkram danach</b><p>Kaufpreisfälligkeit, Rechnungen vom Amt, Konto, Unterlagen: Wir begleiten dich, bis alles läuft.</p></div></li>
+      <li class="rv"><span class="n">8</span><div><b>Deine Immobilie läuft</b><p>Ich bleibe dein Ansprechpartner. Und wenn du später eine zweite oder dritte Wohnung möchtest, bauen wir dein Portfolio gemeinsam weiter auf.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<style>
+.me{display:grid;gap:30px;align-items:center}@media(min-width:820px){.me{grid-template-columns:1fr 1.2fr}}
+.me-img{border-radius:28px;overflow:hidden;aspect-ratio:4/4.6;background:#d9cbbf}
+.me-img img{width:100%;height:100%;object-fit:cover;object-position:50% 18%;display:block}
+.me p.t{color:var(--ink2);line-height:1.6;font-size:1.05rem;margin-top:16px}
+.quote{margin-top:22px;padding:16px 20px;border-radius:18px;background:var(--card);font-weight:600;font-size:1.08rem}
+</style>
+<section class="sec">
+  <div class="wrap me">
+    <div class="me-img rv"><img src="img/sascha-portrait.webp" alt="Porträt von Sascha Urban" width="1000" height="1500" loading="lazy"></div>
+    <div class="rv" style="--d:.1s">
+      <p class="kick">Wer dich berät</p>
+      <h2>Hi, ich bin Sascha.</h2>
+      <p class="t">Ich komme aus einer Bankerfamilie, Finanzen waren bei uns schon immer Thema. Heute bin ich Finanzmakler bei Trinity Finanz in Nordhessen, verheiratet und Papa von zwei Kindern. Vor Ort berate ich persönlich, hier bei immostressfrei online – egal, wo du wohnst.</p>
+      <p class="t">Selbstständig geworden bin ich, um mehr Zeit für meine Familie zu haben. Genau deshalb passt dieses Thema zu mir: Vermögen aufbauen, ohne dass es dir die Zeit frisst, die dir wichtig ist.</p>
+      <p class="quote">„Ich erkläre dir Chancen und Risiken gleich ausführlich. Entscheiden tust du.“</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.book{border-radius:32px;padding:clamp(28px,5vw,52px);background:var(--ink);color:var(--bg);display:grid;gap:28px}
+@media(min-width:820px){.book{grid-template-columns:1.2fr 1fr;align-items:center}}
+.book .kick{color:#ef8a5c}.book h2{color:var(--bg)}
+.book .lead{color:light-dark(#d6d1c8,#55565e)}
+.bk-card{background:var(--bg);color:var(--ink);border-radius:24px;padding:24px;display:grid;gap:14px}
+.bk-card dl{margin:0;display:grid;gap:10px}
+.bk-card div.r{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding-bottom:10px}
+.bk-card dt{color:var(--ink3)}.bk-card dd{margin:0;font-weight:600;text-align:right}
+.bk-card .btn{text-align:center}
+.wa{display:flex;align-items:center;justify-content:center;gap:8px;font-weight:600;color:var(--ink2);text-decoration:none;font-size:.95rem;min-height:44px}
+.wa:hover{color:var(--ink)}.wa svg{width:20px;height:20px;fill:#25D366}
+.tmp{font-size:.78rem;color:var(--ink3);text-align:center}
+</style>
+<section class="sec" id="termin">
+  <div class="wrap book rv">
+    <div>
+      <p class="kick">Dein nächster Schritt</p>
+      <h2>Kostenloses Erstgespräch.</h2>
+      <p class="lead">15 Minuten, in denen du alles fragen darfst. Danach weißt du, ob eine Kapitalanlage-Immobilie zu dir passt – oder eben nicht.</p>
+    </div>
+    <div class="bk-card">
+      <dl>
+        <div class="r"><dt>Dauer</dt><dd>15 Minuten</dd></div>
+        <div class="r"><dt>Wie</dt><dd>Ich rufe dich an</dd></div>
+        <div class="r"><dt>Kosten</dt><dd>0 €</dd></div>
+        <div class="r"><dt>Für wen</dt><dd>bundesweit</dd></div>
+      </dl>
+      <a class="btn" href="https://zeeg.me/saschaurban/Telefon?a1=Kapitalanlage-Immobilie" target="_blank" rel="noopener noreferrer">Termin auswählen</a>
+      <a class="wa" href="https://wa.me/491729913891?text=Hallo%20Sascha%2C%20ich%20interessiere%20mich%20f%C3%BCr%20ein%20Erstgespr%C3%A4ch%20zu%20Kapitalanlage-Immobilien." target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8 0-1.4.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.6-.1 1z"/></svg>Lieber erst per WhatsApp schreiben</a>
+      
+    </div>
+  </div>
+</section>
+
+<style>
+.worry{display:grid;gap:16px;margin-top:34px}@media(min-width:760px){.worry{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.wc{background:var(--card);border-radius:24px;padding:24px;display:grid;gap:12px;align-content:start}
+.wc q{display:block;font-size:1.2rem;font-weight:700;letter-spacing:-.015em;quotes:"„" "“"}
+.wc .sol{display:flex;gap:12px;align-items:flex-start;line-height:1.45}
+.wc .sol i{flex:none;font-style:normal;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font-size:.78rem;font-weight:700;background:var(--terra);color:#fff;margin-top:1px}
+.wc .hon{font-size:.9rem;color:var(--ink3);border-top:1px solid var(--line);padding-top:10px}
+.wc .hon b{color:var(--ink2);font-weight:600}
+.fair{margin-top:22px;font-size:1.05rem;font-weight:600;max-width:680px}
+.fit{display:grid;gap:16px;margin-top:40px}@media(min-width:760px){.fit{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.fit div{border-radius:24px;padding:24px;background:var(--card)}
+.fit h3{font-size:1.15rem;margin-bottom:12px}.fit ul{margin:0;padding-left:20px;display:grid;gap:8px;color:var(--ink2)}
+.fit .yes h3{color:light-dark(#4f7a3f,#a8c69a)}.fit .no h3{color:var(--terra2)}
+</style>
+<section class="sec gray" id="sorgen">
+  <div class="wrap">
+    <p class="kick rv">Ehrlich erklärt</p>
+    <h2 class="rv">Die typischen Sorgen.<br>Und wie das Konzept sie löst.</h2>
+    <p class="lead rv">Fast jeder hat beim Gedanken an eine vermietete Wohnung dieselben Bedenken. Hier ist, was das Konzept dagegen tut – und was du trotzdem wissen solltest.</p>
+    <div class="worry">
+      <div class="wc rv"><q>Was, wenn meine Wohnung leer steht?</q><p class="sol"><i>✓</i><span><b>Mietausfallgarantie über den Mietpool:</b> Auch wenn deine Wohnung leer steht, bekommst du deine Miete.</span></p><p class="hon"><b>Gut zu wissen:</b> Die Garantie gilt für die ersten 6 Jahre. Danach gleicht der Mietpool Leerstand gemeinsam aus.</p></div>
+      <div class="wc rv" style="--d:.06s"><q>Der Mieter ruft mich nachts um drei an.</q><p class="sol"><i>✓</i><span><b>Eigene Hausverwaltung:</b> Mieter melden sich bei Domicil, nicht bei dir. Neuvermietung, Abrechnungen und Kommunikation laufen über die Verwaltung.</span></p><p class="hon"><b>Gut zu wissen:</b> Über die App siehst du jederzeit, was mit deiner Wohnung passiert. Einmal im Jahr gibt es die Eigentümerversammlung, auch online.</p></div>
+      <div class="wc rv" style="--d:.12s"><q>Plötzlich kommt eine teure Sonderumlage.</q><p class="sol"><i>✓</i><span><b>Erst saniert, dann gespart:</b> Das Gebäude wird nach TÜV-Gutachten modernisiert, die Rücklage der Eigentümergemeinschaft startet bereits gut gefüllt.</span></p><p class="hon"><b>Gut zu wissen:</b> Weitere Sonderumlagen sind nicht geplant. Über Jahrzehnte entscheidet aber immer die Eigentümergemeinschaft.</p></div>
+      <div class="wc rv" style="--d:.18s"><q>Und wenn die Zinsen steigen?</q><p class="sol"><i>✓</i><span><b>Lange Zinssicherheit:</b> Die Finanzierung über die Finanzierungsexperten von Domicil wird auf Dauer geplant – mit langer Zinsbindung oder Bausparvertrag als Anschluss.</span></p><p class="hon"><b>Gut zu wissen:</b> Längere Sicherheit kostet etwas mehr Zins. Das steht offen in deiner Rechnung.</p></div>
+    </div>
+    <p class="fair rv">Keine Kapitalanlage ist ohne Risiko. Im Gespräch gehen wir Vertrag, Rechnung und Annahmen gemeinsam durch.</p>
+    <div class="fit">
+      <div class="yes rv"><h3>Passt gut, wenn du …</h3><ul><li>ein regelmäßiges Einkommen hast</li><li>langfristig Vermögen aufbauen willst</li><li>keine Zeit oder Lust auf Verwaltung hast</li></ul></div>
+      <div class="no rv" style="--d:.08s"><h3>Passt eher nicht, wenn du …</h3><ul><li>schnelle Gewinne erwartest</li><li>in den nächsten Jahren an das Geld musst</li><li>keine Reserve für Unvorhergesehenes hast</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.faq{margin-top:30px;max-width:720px;border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center;padding:18px 2px;font-weight:600;font-size:1.06rem;min-height:44px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.4rem;color:var(--terra2);transition:transform .2s}.faq details[open] summary::after{transform:rotate(45deg)}
+.faq p{color:var(--ink2);padding:0 2px 18px;line-height:1.5}
+</style>
+<section class="sec">
+  <div class="wrap">
+    <p class="kick rv">Häufige Fragen</p>
+    <h2 class="rv">Gut zu wissen.</h2>
+    <div class="faq rv">
+      <details><summary>Was kostet das Erstgespräch?</summary><p>Nichts. Das Gespräch ist kostenlos und verpflichtet dich zu nichts.</p></details>
+      <details><summary>Wie läuft das Erstgespräch ab?</summary><p>Du buchst dir einen Termin, ich rufe dich zur gebuchten Zeit an. Du brauchst nichts vorzubereiten – nur ein paar Minuten Ruhe und deine Fragen.</p></details>
+      <details><summary>Brauche ich Eigenkapital?</summary><p>Das hängt vom Objekt, deiner Situation und der Bank ab. Genau das klären wir im Gespräch mit deinen Zahlen.</p></details>
+      <details><summary>Muss ich nach dem Gespräch etwas kaufen?</summary><p>Nein. Das Erstgespräch ist zum Verstehen da. Ob und wann du weitermachst, entscheidest allein du.</p></details>
+      <details><summary>Wer ist Domicil?</summary><p>Die Domicil Real Estate Group ist ein Immobilienunternehmen aus München, gegründet 2009. Domicil kauft ganze Wohnanlagen in Deutschland, modernisiert sie und verwaltet sie mit eigenem Team. Ich berate dich und begleite dich durch den ganzen Prozess.</p></details>
+      <details><summary>Ich wohne nicht in Nordhessen. Geht das trotzdem?</summary><p>Ja. Das Erstgespräch läuft telefonisch, die weitere Beratung online – egal, wo du in Deutschland wohnst.</p></details>
+    </div>
+  </div>
+</section>
+</main>
+
+<style>
+.foot{padding:28px 20px 44px;font-size:.8rem;color:var(--ink3);line-height:1.6;border-top:1px solid var(--line)}
+.foot .wrap{display:grid;gap:10px}
+.foot a{color:var(--ink2);text-decoration:none}.foot a:hover{text-decoration:underline}
+.foot details summary{cursor:pointer;color:var(--ink2);display:inline}
+.foot details div{margin-top:10px;display:grid;gap:4px}
+</style>
+<footer class="foot">
+  <div class="wrap">
+    <p><b>immostressfrei</b> · Sascha Urban · Versicherungsmakler mit Erlaubnis nach § 34d Abs. 1 GewO (IHK Kassel-Marburg) · Trinity Finanz GmbH</p>
+    <p>Hinweis: Diese Seite informiert über Kapitalanlage-Immobilien und stellt keine Anlage-, Steuer- oder Rechtsberatung dar. Objekte, Verwaltung und Mietpool: Domicil Real Estate Group. Die Vermittlung von Immobilien-Kaufverträgen erfolgt über einen Partner mit Erlaubnis nach § 34c GewO, die Finanzierung über die Finanzierungspartner von Domicil. Angaben zum Mietpool gelten nach Maßgabe der jeweiligen Objektverträge. Renditen und Wertentwicklungen sind nicht garantiert.</p>
+    <p><a href="https://www.instagram.com/immostressfrei/" target="_blank" rel="noopener noreferrer">Instagram</a> · <a href="https://www.saschaurban-finanzmakler.de" target="_blank" rel="noopener noreferrer">Versicherungen &amp; Vorsorge</a></p>
+    <p><a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></p>
+  </div>
+</footer>
+
+<script>
+{
+  const els=document.querySelectorAll('.rv');
+  const io=new IntersectionObserver(es=>{for(const e of es){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}},{threshold:.12});
+  els.forEach(el=>io.observe(el));
+  const steps=document.getElementById('steps');
+  const items=steps?[...steps.children]:[];
+  const onScroll=()=>{
+    if(!steps)return;
+    const r=steps.getBoundingClientRect(),vh=innerHeight;
+    const p=Math.min(1,Math.max(0,(vh*.6-r.top)/r.height));
+    steps.style.setProperty('--fill',p.toFixed(3));
+    items.forEach((li,i)=>li.classList.toggle('on',p>=i/(items.length-1)-.02));
+  };
+  addEventListener('scroll',onScroll,{passive:true});onScroll();
+}
+</script>
+</body>
+</html>
