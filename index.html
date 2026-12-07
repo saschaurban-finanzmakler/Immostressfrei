@@ -32,7 +32,7 @@ h1,h2,h3{margin:0;letter-spacing:-.025em;line-height:1.06;text-wrap:balance}p{ma
 .nav{position:sticky;top:0;z-index:20;background:light-dark(rgba(255,255,255,.75),rgba(20,21,25,.75));backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid var(--line)}
 .nav-in{max-width:1000px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-size:1.02rem;letter-spacing:-.02em}
-.logo svg{width:40px;height:30px;flex:none}.logo b{font-weight:700}.logo span{font-weight:400}
+.logo .lic{width:40px;height:40px;flex:none;border-radius:10px;display:block}.logo b{font-weight:700}.logo span{font-weight:400}
 .pill{font-size:.84rem;font-weight:600;color:#fff;background:var(--terra);border-radius:980px;padding:8px 15px;text-decoration:none;white-space:nowrap}
 </style>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -48,7 +48,7 @@ h1,h2,h3{margin:0;letter-spacing:-.025em;line-height:1.06;text-wrap:balance}p{ma
 </svg>
 <header class="nav">
   <div class="nav-in">
-    <a class="logo" href="#top" aria-label="immostressfrei Startseite"><svg><use href="#mark"/></svg><span>immo<b>stressfrei</b></span></a>
+    <a class="logo" href="#top" aria-label="immostressfrei Startseite"><img class="lic" src="img/icon-liegestuhl.png" alt="" width="40" height="40"><span>immo<b>stressfrei</b></span></a>
     <a class="pill" href="#termin">Erstgespräch buchen</a>
   </div>
 </header>
@@ -142,7 +142,7 @@ h1,h2,h3{margin:0;letter-spacing:-.025em;line-height:1.06;text-wrap:balance}p{ma
   <span class="chip" style="left:22.1%;top:69.5%">Eigentümer&shy;versammlung</span>
   <span class="chip" style="left:19.2%;top:35.6%">Anrufe von Mietern</span>
   <div class="hub" id="hub"><div><b id="hub-t">Du</b><small id="hub-s">kümmerst dich um alles</small></div></div>
-  <div class="you"><svg aria-hidden="true"><use href="#mark"/></svg>Du: Mietausschüttung &amp; App</div>
+  <div class="you"><img src="img/icon-liegestuhl.png" alt="" width="28" height="28" style="border-radius:7px">Du: Mietausschüttung &amp; App</div>
 </div>
 <p class="dcap" id="dcap" aria-live="polite">Fünf Baustellen, eine Person: du.<span>So sieht eine vermietete Wohnung aus, wenn du sie selbst verwaltest.</span></p>
 <script>
