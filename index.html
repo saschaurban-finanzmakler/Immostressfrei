@@ -11,8 +11,8 @@
    PICTURE: Sascha im Foto unter dem Terrakotta-Dach, Liegestuhl-Marke
    COLOUR+TYPE: Weiß/Hellgrau, Anthrazit, Terrakotta als einziger Akzent, Salbei sparsam; Systemschrift wie die Hauptseite
    LAYOUT: zentrierter Hero, dann Bänder: Problem, stressfrei konkret, ehrlich, Ablauf, über mich, Termin, FAQ */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141519);--bg2:light-dark(#f5f5f7,#1c1d23);--card:light-dark(#ffffff,#22232a);--ink:light-dark(#1b1c22,#f3eee4);--ink2:light-dark(#55565e,#b9b5ad);--ink3:light-dark(#86868b,#8d8a85);--line:light-dark(rgba(0,0,0,.09),rgba(255,255,255,.1));--terra:#d9693a;--terra2:light-dark(#c45a2d,#ef8a5c);--sage:#8fb37f;--f:-apple-system,BlinkMacSystemFont,"SF Pro Display","Inter","Segoe UI",Roboto,sans-serif}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light;--bg:light-dark(#efe7db,#141519);--bg2:light-dark(#e5dacb,#1c1d23);--card:light-dark(#f8f3ec,#22232a);--ink:light-dark(#1b1c22,#f3eee4);--ink2:light-dark(#55565e,#b9b5ad);--ink3:light-dark(#86868b,#8d8a85);--line:light-dark(rgba(0,0,0,.09),rgba(255,255,255,.1));--terra:#d9693a;--terra2:light-dark(#c45a2d,#ef8a5c);--sage:#8fb37f;--f:-apple-system,BlinkMacSystemFont,"SF Pro Display","Inter","Segoe UI",Roboto,sans-serif}
+:root[data-theme]{color-scheme:light}
 *{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:64px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--f);-webkit-font-smoothing:antialiased;letter-spacing:-.01em;overflow-x:clip}
 h1,h2,h3{margin:0;letter-spacing:-.025em;line-height:1.06;text-wrap:balance}p{margin:0}a{color:inherit}
@@ -29,7 +29,7 @@ h1,h2,h3{margin:0;letter-spacing:-.025em;line-height:1.06;text-wrap:balance}p{ma
 <body>
 
 <style>
-.nav{position:sticky;top:0;z-index:20;background:light-dark(rgba(255,255,255,.75),rgba(20,21,25,.75));backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid var(--line)}
+.nav{position:sticky;top:0;z-index:20;background:light-dark(rgba(239,231,219,.85),rgba(20,21,25,.75));backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid var(--line)}
 .nav-in{max-width:1000px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-size:1.02rem;letter-spacing:-.02em}
 .logo .lic{width:40px;height:40px;flex:none;border-radius:10px;display:block}.logo b{font-weight:700}.logo span{font-weight:400}
