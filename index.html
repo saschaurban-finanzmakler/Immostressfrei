@@ -169,11 +169,43 @@ h1,h2,h3{margin:0;letter-spacing:-.025em;line-height:1.06;text-wrap:balance}p{ma
 .partner .x{color:#86868b;font-size:1.1rem}
 .partner .dm{height:38px;width:auto;display:block}
 .partner small{flex-basis:100%;color:#6e6e73;font-size:.84rem}
-.cl{display:grid;gap:16px;margin-top:34px}@media(min-width:760px){.cl{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(min-width:1000px){.cl{grid-template-columns:repeat(4,minmax(0,1fr))}}
-.cl .tile{position:relative;padding-top:58px}
-.cl .no{position:absolute;top:22px;left:22px;font-size:.8rem;font-weight:700;color:var(--terra2)}
-.cl ul{margin:10px 0 0;padding-left:18px;color:var(--ink2);display:grid;gap:4px;font-size:.95rem}
-.hand{margin-top:22px;border-radius:24px;padding:24px;background:var(--ink);color:var(--bg)}
+.org{margin-top:38px}
+.org-top{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:620px;margin:0 auto}
+.org-p{background:#fff;border-radius:20px;padding:18px 14px 16px;text-align:center;box-shadow:0 10px 30px -18px rgba(0,0,0,.35);display:flex;flex-direction:column;align-items:center;gap:10px}
+.org-p .lg{height:44px;max-width:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-weight:700;color:#1b1c22;font-size:.92rem;line-height:1}
+.org-p .lg img{max-height:100%;max-width:100%;width:auto;height:auto;display:block;object-fit:contain}.org-p .lg.t{height:56px}.org-p .lg.t img{height:30px}.org-p.d .lg{height:56px}
+.org-p .role{font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--terra2)}
+.org-p.d .role{color:var(--sage)}
+.org-p p{font-size:.86rem;line-height:1.35;color:#55565e}
+.org-br{position:relative;height:40px;max-width:620px;margin:0 auto}
+.org-br::before{content:"";position:absolute;left:25%;right:25%;top:0;height:22px;border:2.5px solid var(--terra);border-top:0;border-radius:0 0 16px 16px;border-right-color:var(--sage);border-bottom-color:transparent;background:linear-gradient(90deg,var(--terra),var(--sage)) bottom/100% 2.5px no-repeat}
+.org-br::after{content:"";position:absolute;left:50%;top:22px;width:2.5px;height:18px;margin-left:-1px;background:linear-gradient(var(--terra),var(--sage))}
+.org-you{display:flex;align-items:center;gap:10px;width:fit-content;margin:0 auto;padding:10px 18px 10px 10px;border-radius:980px;background:var(--ink);color:var(--bg);font-weight:700;font-size:.98rem;box-shadow:0 14px 30px -16px rgba(0,0,0,.6)}
+.org-you img{width:34px;height:34px;border-radius:9px;display:block}
+.org-you small{display:block;font-weight:500;font-size:.78rem;opacity:.7}
+.zz{position:relative;margin-top:0;padding-top:30px;display:grid;gap:30px}
+.zz::before{content:"";position:absolute;left:50%;top:0;bottom:40px;width:2.5px;margin-left:-1px;background:linear-gradient(var(--sage),var(--terra) 12%,var(--sage));opacity:.55}
+.zz .tile{position:relative;width:88%;padding:30px 22px 24px;box-shadow:0 14px 34px -22px rgba(0,0,0,.4)}
+.zz .tile:nth-child(odd){justify-self:start}.zz .tile:nth-child(even){justify-self:end}
+.zz .n{position:absolute;top:-17px;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:.92rem;color:#fff;background:var(--c);box-shadow:0 0 0 6px var(--bg)}
+.zz .tile:nth-child(odd) .n{left:calc(56.82% - 17px)}
+.zz .tile:nth-child(even) .n{left:calc(43.18% - 17px)}
+.zz .lab{font-size:.78rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--c)}
+.zz h3{margin-top:6px}
+.zz ul{margin:10px 0 0;padding:0;list-style:none;color:var(--ink2);display:grid;gap:6px;font-size:.95rem}
+.zz li{display:flex;gap:8px;align-items:baseline}.zz li::before{content:"";flex:none;width:6px;height:6px;border-radius:50%;background:var(--c);transform:translateY(-2px)}
+.zz .tile.rv:nth-child(odd){transform:translateX(-26px)}.zz .tile.rv:nth-child(even){transform:translateX(26px)}.zz .tile.rv.in{transform:none}
+@media(min-width:760px){
+ .zz{gap:0;padding-top:40px}
+ .zz .tile{width:calc(50% - 46px)}
+ .zz .tile:nth-child(n+2){margin-top:-70px}
+ .zz .n{top:34px}
+ .zz .tile:nth-child(odd) .n{left:auto;right:-63px}.zz .tile:nth-child(even) .n{left:-63px}
+ .zz .tile::after{content:"";position:absolute;top:50px;width:29px;height:2px;background:var(--c);opacity:.5}
+ .zz .tile:nth-child(odd)::after{right:-29px}.zz .tile:nth-child(even)::after{left:-29px}
+ .org-p{padding:22px 20px}.org-p .lg.t{flex-direction:row;gap:10px;font-size:1.02rem}
+}
+.hand{margin-top:34px;border-radius:24px;padding:24px;background:var(--ink);color:var(--bg)}
 .hand b{display:block;font-size:1.2rem;margin-bottom:12px}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chips span{font-size:.9rem;font-weight:600;padding:8px 14px;border-radius:980px;background:light-dark(rgba(255,255,255,.1),rgba(0,0,0,.08));white-space:nowrap}
@@ -197,23 +229,25 @@ h1,h2,h3{margin:0;letter-spacing:-.025em;line-height:1.06;text-wrap:balance}p{ma
     <p class="kick rv">Das Konzept dahinter</p>
     <h2 class="rv">Beratung von mir.<br>Immobilie und Verwaltung von Domicil.</h2>
     <p class="lead rv">Ich arbeite mit der Domicil Real Estate Group zusammen. Domicil kauft ganze Wohnanlagen, modernisiert sie und verwaltet sie selbst. Du kaufst eine einzelne Wohnung darin – und musst dich um nichts davon kümmern.</p>
-    <div class="partner rv">
-      <span class="tr"><img src="img/trinity-symbol-blau.png" alt="" width="200" height="184">Trinity Finanz</span>
-      <span class="x" aria-hidden="true">×</span>
-      <img class="dm" src="img/domicil-logo.png" alt="Domicil Real Estate Group" width="424" height="112">
-      <small>Deine Beratung und Begleitung: Sascha Urban, Trinity Finanz. Objekt, Verwaltung und Mietpool: Domicil.</small>
-    </div>
-    <div class="cl">
-      <div class="tile rv"><span class="no">1 · Lage</span><h3>Der Standort zuerst</h3><p>Jeder Standort wird vor dem Kauf genau geprüft.</p><ul><li>Makro- und Mikrolage</li><li>Arbeitsmarkt und Pendler</li><li>Bevölkerung und Wohnungsbedarf</li></ul></div>
-      <div class="tile rv" style="--d:.06s"><span class="no">2 · Gebäude</span><h3>Unabhängig geprüft</h3><p>Domicil kauft das ganze Gebäude, nicht einzelne Wohnungen.</p><ul><li>TÜV-Baugutachten von außen</li><li>Modernisierung nach Gutachten</li><li>Rücklage von Anfang an aufgefüllt</li></ul></div>
-      <div class="tile rv" style="--d:.12s"><span class="no">3 · Mieter</span><h3>Miete abgesichert</h3><p>Alle Mieten der Anlage fließen in einen gemeinsamen Mietpool.</p><ul><li>Geförderter Mietpool</li><li>Professionelle Mieterauswahl</li><li>Renovierung bei Mieterwechsel</li></ul></div>
-      <div class="tile rv" style="--d:.18s"><span class="no">4 · Verwaltung</span><h3>Alles im eigenen Haus</h3><p>Keine Fremdverwaltung, keine Drittanbieter.</p><ul><li>WEG- und Mietverwaltung</li><li>Neuvermietung und Abrechnung</li><li>Technik und Rechtsabteilung</li></ul></div>
+    <div class="org">
+      <div class="org-top">
+        <div class="org-p t rv"><span class="role">Beratung</span><span class="lg t"><img src="img/trinity-symbol-blau.png" alt="" width="200" height="184">Trinity Finanz</span><p>Sascha Urban berät und begleitet dich – vom Erstgespräch bis nach dem Kauf.</p></div>
+        <div class="org-p d rv" style="--d:.08s"><span class="role">Immobilie</span><span class="lg"><img src="img/domicil-logo.png" alt="Domicil Real Estate Group" width="424" height="112"></span><p>Objekt, Verwaltung und Mietpool – alles aus einer Hand.</p></div>
+      </div>
+      <div class="org-br" aria-hidden="true"></div>
+      <div class="org-you rv"><img src="img/icon-liegestuhl.png" alt="" width="34" height="34"><span>Deine Wohnung<small>So wird sie ausgewählt und betreut</small></span></div>
+      <div class="zz">
+        <div class="tile rv" style="--c:#d9693a"><span class="n">1</span><span class="lab">Lage</span><h3>Der Standort zuerst</h3><p>Jeder Standort wird vor dem Kauf genau geprüft.</p><ul><li>Makro- und Mikrolage</li><li>Arbeitsmarkt und Pendler</li><li>Bevölkerung und Wohnungsbedarf</li></ul></div>
+        <div class="tile rv" style="--c:#b0574a"><span class="n">2</span><span class="lab">Gebäude</span><h3>Unabhängig geprüft</h3><p>Domicil kauft das ganze Gebäude, nicht einzelne Wohnungen.</p><ul><li>TÜV-Baugutachten von außen</li><li>Modernisierung nach Gutachten</li><li>Rücklage von Anfang an aufgefüllt</li></ul></div>
+        <div class="tile rv" style="--c:#6f4d62"><span class="n">3</span><span class="lab">Mieter</span><h3>Miete abgesichert</h3><p>Alle Mieten der Anlage fließen in einen gemeinsamen Mietpool.</p><ul><li>Geförderter Mietpool</li><li>Professionelle Mieterauswahl</li><li>Renovierung bei Mieterwechsel</li></ul></div>
+        <div class="tile rv" style="--c:#23406e"><span class="n">4</span><span class="lab">Verwaltung</span><h3>Alles im eigenen Haus</h3><p>Keine Fremdverwaltung, keine Drittanbieter.</p><ul><li>WEG- und Mietverwaltung</li><li>Neuvermietung und Abrechnung</li><li>Technik und Rechtsabteilung</li></ul></div>
+      </div>
     </div>
     <div class="hand rv">
             <div class="wheel rv" aria-label="Leistungen von Domicil aus einer Hand: Eigene Hausverwaltung, Finanzierungsexperten, Rechtsabteilung, Eigentümer-App, Hilfe beim Papierkram, Hilfe beim Verkauf">
         <svg viewBox="0 0 100 100" aria-hidden="true"><path class="seg0" d="M39.33 30.76 A22 22 0 0 1 60.67 30.76" stroke="#d9693a"/><path class="seg1" d="M61.33 31.14 A22 22 0 0 1 72.00 49.62" stroke="#e3884f"/><path class="seg2" d="M72.00 50.38 A22 22 0 0 1 61.33 68.86" stroke="#e8a05f"/><path class="seg3" d="M60.67 69.24 A22 22 0 0 1 39.33 69.24" stroke="#a08f9a"/><path class="seg4" d="M38.67 68.86 A22 22 0 0 1 28.00 50.38" stroke="#5f7397"/><path class="seg5" d="M28.00 49.62 A22 22 0 0 1 38.67 31.14" stroke="#3d6099"/></svg>
         <div class="wc-c"><b>Alles aus<br>einer Hand</b></div>
-        <span class="wl" style="left:50.0%;top:12.0%"><i style="background:#d9693a"></i>Eigene Hausverwaltung</span><span class="wl" style="left:82.9%;top:31.0%"><i style="background:#e3884f"></i>Finanzierungs&shy;experten</span><span class="wl" style="left:82.9%;top:69.0%"><i style="background:#e8a05f"></i>Rechts&shy;abteilung</span><span class="wl" style="left:50.0%;top:88.0%"><i style="background:#a08f9a"></i>Eigentümer-App</span><span class="wl" style="left:17.1%;top:69.0%"><i style="background:#5f7397"></i>Hilfe beim Papierkram</span><span class="wl" style="left:17.1%;top:31.0%"><i style="background:#3d6099"></i>Hilfe beim Verkauf</span>
+        <span class="wl" style="left:50.0%;top:12.0%"><i style="background:#d9693a"></i>Eigene Haus&shy;verwaltung</span><span class="wl" style="left:82.9%;top:31.0%"><i style="background:#e3884f"></i>Finanzierungs&shy;experten</span><span class="wl" style="left:82.9%;top:69.0%"><i style="background:#e8a05f"></i>Rechts&shy;abteilung</span><span class="wl" style="left:50.0%;top:88.0%"><i style="background:#a08f9a"></i>Eigentümer-App</span><span class="wl" style="left:17.1%;top:69.0%"><i style="background:#5f7397"></i>Hilfe beim Papierkram</span><span class="wl" style="left:17.1%;top:31.0%"><i style="background:#3d6099"></i>Hilfe beim Verkauf</span>
       </div>
       <p class="kpi2">Domicil: gegründet <b>2009</b> · <b>München &amp; Augsburg</b> · rund <b>125 Mitarbeiter</b> (Stand Ende 2024)</p>
     </div>
