@@ -90,7 +90,7 @@ h1,h2,h3{margin:0;letter-spacing:-.025em;line-height:1.06;text-wrap:balance}p{ma
   <p class="lead rv" style="--d:0.57s">Du investierst in eine vermietete Wohnung. Vermietung, Hausverwaltung und Instandhaltung laufen über ein Konzept – nicht über deinen Feierabend. Ehrlich erklärt, mit Chancen und Risiken.</p>
   <div class="ctas rv" style="--d:0.63s">
     <a class="btn" href="#termin">Kostenloses Erstgespräch buchen</a>
-    <a class="lnk" href="#konzept">So funktioniert's ›</a>
+    <a class="lnk" href="#check">Passt das zu mir? 60-Sek.-Check ›</a>
   </div>
   <div class="facts rv" style="--d:0.69s"><span>15 Min. am Telefon</span><span>Kostenlos &amp; unverbindlich</span><span>Bundesweit</span></div>
   <div class="himg rv" style="--d:0.75s">
@@ -347,6 +347,167 @@ h1,h2,h3{margin:0;letter-spacing:-.025em;line-height:1.06;text-wrap:balance}p{ma
     </div>
   </div>
 </section>
+
+<style>
+.fn{margin-top:30px;max-width:640px;background:var(--card);border-radius:28px;padding:clamp(20px,4vw,34px);box-shadow:0 20px 50px -30px rgba(0,0,0,.6);border:1px solid var(--line)}
+.fn-top{display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:.85rem;color:var(--ink3);font-weight:600}
+.fn-bar{height:6px;border-radius:9px;background:rgba(238,217,164,.12);margin:10px 0 22px;overflow:hidden}
+.fn-bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#eed9a4,#c8641c);border-radius:9px;transition:width .4s}
+.fn-step{display:none}.fn-step.on{display:block;animation:fnin .35s ease}
+@keyframes fnin{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.fn h3{font-size:clamp(1.25rem,3.4vw,1.55rem);letter-spacing:-.015em;margin-bottom:6px}
+.fn .hint{color:var(--ink2);font-size:.93rem;margin-bottom:16px}
+.fn-opts{display:grid;gap:10px}@media(min-width:560px){.fn-opts.two{grid-template-columns:1fr 1fr}}
+.fn-opt{display:flex;align-items:center;gap:12px;width:100%;text-align:left;font:inherit;font-weight:600;font-size:1rem;color:var(--ink);background:rgba(238,217,164,.06);border:1.5px solid var(--line);border-radius:16px;padding:14px 16px;cursor:pointer;transition:border-color .2s,background .2s,transform .15s}
+.fn-opt:hover{border-color:#e3a866}.fn-opt:active{transform:scale(.98)}
+.fn-opt[aria-pressed="true"]{border-color:#c8641c;background:rgba(200,100,28,.16)}
+.fn-opt span{font-size:1.3rem;line-height:1}
+.fn-back{margin-top:16px;background:none;border:0;color:var(--ink3);font:inherit;font-size:.9rem;cursor:pointer;padding:6px 0}
+.fn-back:hover{color:var(--ink)}
+.fn label.f{display:block;font-size:.85rem;font-weight:600;color:var(--ink2);margin:12px 0 6px}
+.fn input[type=text],.fn input[type=tel],.fn input[type=email],.fn select{width:100%;font:inherit;font-size:1rem;color:var(--ink);background:rgba(0,0,0,.18);border:1.5px solid var(--line);border-radius:14px;padding:13px 14px;outline:none}
+.fn input:focus,.fn select:focus{border-color:#e3a866}
+.fn select option{color:#2a1c14}
+.fn-row{display:grid;gap:0 12px}@media(min-width:560px){.fn-row{grid-template-columns:1fr 1fr}}
+.fn-ck{display:flex;gap:12px;align-items:flex-start;margin-top:16px;font-size:.88rem;line-height:1.45;color:var(--ink2);cursor:pointer}
+.fn-ck input{flex:none;width:22px;height:22px;margin-top:1px;accent-color:#c8641c}
+.fn-ck a{color:var(--terra2)}
+.fn .btn{width:100%;margin-top:20px;border:0;cursor:pointer;font-family:inherit}
+.fn .btn[disabled]{opacity:.6;cursor:wait}
+.fn-err{display:none;margin-top:12px;color:#ffb48a;font-size:.9rem;font-weight:600}
+.fn-done{text-align:center;padding:10px 0}
+.fn-done .ok{width:64px;height:64px;border-radius:50%;margin:0 auto 14px;display:grid;place-items:center;background:#c8641c;color:#fff;font-size:1.8rem;font-weight:800}
+.fn-done p{color:var(--ink2);margin:8px auto 0;max-width:440px}
+.fn-done .btn{width:auto;margin-top:22px}
+.fn-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+</style>
+<section class="sec gray" id="check">
+  <div class="wrap rv">
+    <p class="kick">60-Sekunden-Check</p>
+    <h2>Passt eine Kapitalanlage-Immobilie zu dir?</h2>
+    <p class="lead">Fünf kurze Fragen zum Antippen. Danach melde ich mich persönlich bei dir – mit einer ehrlichen Einschätzung, auch wenn sie „eher nicht“ lautet.</p>
+    <form class="fn" id="fn" novalidate>
+      <div class="fn-top"><span id="fn-cnt">Frage 1 von 5</span><span>ca. 60 Sek.</span></div>
+      <div class="fn-bar"><i id="fn-bar"></i></div>
+
+      <div class="fn-step on" data-q="ziel">
+        <h3>Was ist dein wichtigstes Ziel?</h3><p class="hint">Wähle das, was am ehesten passt.</p>
+        <div class="fn-opts two">
+          <button type="button" class="fn-opt" data-v="Altersvorsorge"><span>🌅</span>Fürs Alter vorsorgen</button>
+          <button type="button" class="fn-opt" data-v="Vermögen aufbauen"><span>📈</span>Vermögen aufbauen</button>
+          <button type="button" class="fn-opt" data-v="Steuern sparen"><span>🧾</span>Steuern sparen</button>
+          <button type="button" class="fn-opt" data-v="Erst mal informieren"><span>💡</span>Erst mal informieren</button>
+        </div>
+      </div>
+
+      <div class="fn-step" data-q="beruf">
+        <h3>Wie bist du beruflich aufgestellt?</h3><p class="hint">Wichtig für die Finanzierung.</p>
+        <div class="fn-opts">
+          <button type="button" class="fn-opt" data-v="Angestellt"><span>💼</span>Angestellt</button>
+          <button type="button" class="fn-opt" data-v="Verbeamtet"><span>🏛️</span>Verbeamtet</button>
+          <button type="button" class="fn-opt" data-v="Selbstständig"><span>🚀</span>Selbstständig</button>
+          <button type="button" class="fn-opt" data-v="Sonstiges"><span>✳️</span>Etwas anderes</button>
+        </div>
+      </div>
+
+      <div class="fn-step" data-q="einkommen">
+        <h3>Wie hoch ist euer Netto-Haushaltseinkommen im Monat?</h3><p class="hint">Grobe Spanne reicht – bleibt natürlich unter uns.</p>
+        <div class="fn-opts two">
+          <button type="button" class="fn-opt" data-v="unter 2.500 €">unter 2.500 €</button>
+          <button type="button" class="fn-opt" data-v="2.500 – 4.000 €">2.500 – 4.000 €</button>
+          <button type="button" class="fn-opt" data-v="4.000 – 6.000 €">4.000 – 6.000 €</button>
+          <button type="button" class="fn-opt" data-v="über 6.000 €">über 6.000 €</button>
+        </div>
+      </div>
+
+      <div class="fn-step" data-q="eigenkapital">
+        <h3>Hast du Eigenkapital, das du einsetzen könntest?</h3><p class="hint">Ersparnisse, die du nicht als Notgroschen brauchst.</p>
+        <div class="fn-opts two">
+          <button type="button" class="fn-opt" data-v="Keins">Keins</button>
+          <button type="button" class="fn-opt" data-v="bis 10.000 €">bis 10.000 €</button>
+          <button type="button" class="fn-opt" data-v="10.000 – 30.000 €">10.000 – 30.000 €</button>
+          <button type="button" class="fn-opt" data-v="über 30.000 €">über 30.000 €</button>
+        </div>
+      </div>
+
+      <div class="fn-step" data-q="start">
+        <h3>Wann möchtest du starten?</h3><p class="hint">Ganz ohne Druck.</p>
+        <div class="fn-opts">
+          <button type="button" class="fn-opt" data-v="So bald wie möglich"><span>⚡</span>So bald wie möglich</button>
+          <button type="button" class="fn-opt" data-v="In den nächsten 6 Monaten"><span>🗓️</span>In den nächsten 6 Monaten</button>
+          <button type="button" class="fn-opt" data-v="Weiß ich noch nicht"><span>🤔</span>Weiß ich noch nicht</button>
+        </div>
+      </div>
+
+      <div class="fn-step" data-q="kontakt">
+        <h3>Wohin darf ich mich melden?</h3><p class="hint">Ich schaue mir deine Antworten an und melde mich persönlich – kein Callcenter, keine Weitergabe.</p>
+        <div class="fn-row">
+          <div><label class="f" for="fn-vn">Vorname</label><input id="fn-vn" name="vorname" type="text" autocomplete="given-name" required></div>
+          <div><label class="f" for="fn-nn">Nachname</label><input id="fn-nn" name="nachname" type="text" autocomplete="family-name" required></div>
+        </div>
+        <label class="f" for="fn-tel">Telefon</label><input id="fn-tel" name="telefon" type="tel" autocomplete="tel" inputmode="tel" required>
+        <label class="f" for="fn-mail">E-Mail</label><input id="fn-mail" name="email" type="email" autocomplete="email" required>
+        <label class="f" for="fn-zeit">Wann erreiche ich dich am besten?</label>
+        <select id="fn-zeit" name="erreichbarkeit"><option>Egal</option><option>Vormittags</option><option>Mittags</option><option>Nachmittags</option><option>Abends (ab 18 Uhr)</option></select>
+        <div class="fn-hp" aria-hidden="true"><label>Bitte leer lassen<input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
+        <label class="fn-ck"><input type="checkbox" id="fn-call" name="einwilligung_telefon" value="ja">
+          <span id="fn-call-txt">Ja, Sascha Urban (Trinity Finanz GmbH) darf mich zu meiner Anfrage rund um Kapitalanlage-Immobilien telefonisch und per E-Mail kontaktieren. Die Einwilligung kann ich jederzeit per E-Mail an sascha.urban@trinity-finanz.de widerrufen.</span></label>
+        <label class="fn-ck"><input type="checkbox" id="fn-ds" name="datenschutz_gelesen" value="ja">
+          <span>Ich habe die <a href="datenschutz.html" target="_blank">Datenschutzerklärung</a> gelesen.</span></label>
+        <button type="submit" class="btn" id="fn-send">Einschätzung anfordern</button>
+        <p class="fn-err" id="fn-err"></p>
+      </div>
+
+      <div class="fn-step fn-done" data-q="done">
+        <div class="ok">✓</div>
+        <h3>Danke, <span id="fn-name"></span>!</h3>
+        <p>Deine Antworten sind bei mir angekommen. Ich melde mich in der Regel innerhalb von 1–2 Werktagen.</p>
+        <p>Du willst nicht warten? Dann such dir direkt einen Telefontermin aus.</p>
+        <a class="btn" href="https://zeeg.me/saschaurban/Telefon?a1=Kapitalanlage-Immobilie" target="_blank" rel="noopener noreferrer">Termin direkt auswählen</a>
+      </div>
+
+      <button type="button" class="fn-back" id="fn-back" hidden>‹ Zurück</button>
+    </form>
+  </div>
+</section>
+<script>
+(function(){
+  /* Formular-Dienst: Endpunkt hier eintragen (z. B. https://forms.formward.eu/f/XXXX). Leer = Formular nicht verbunden. */
+  var ENDPOINT='';
+  var f=document.getElementById('fn');if(!f)return;
+  var steps=[].slice.call(f.querySelectorAll('.fn-step')),i=0,ans={},N=steps.length-1;
+  var bar=document.getElementById('fn-bar'),cnt=document.getElementById('fn-cnt'),back=document.getElementById('fn-back'),err=document.getElementById('fn-err');
+  function show(n){steps.forEach(function(s,k){s.classList.toggle('on',k===n)});i=n;
+    bar.style.width=(n>=N?100:Math.round(n/N*100))+'%';cnt.textContent=n>=N?'Fertig':(n===N-1?'Letzter Schritt':'Frage '+(n+1)+' von '+(N-1));
+    back.hidden=(n===0||n===N);}
+  f.addEventListener('click',function(e){var b=e.target.closest('.fn-opt');if(!b)return;
+    var st=b.closest('.fn-step');[].forEach.call(st.querySelectorAll('.fn-opt'),function(x){x.setAttribute('aria-pressed',x===b)});
+    ans[st.dataset.q]=b.dataset.v;setTimeout(function(){show(i+1);var t=f.getBoundingClientRect().top;if(t<0)f.scrollIntoView({behavior:'smooth',block:'start'})},220);});
+  back.addEventListener('click',function(){if(i>0)show(i-1)});
+  function fail(m){err.textContent=m;err.style.display='block'}
+  f.addEventListener('submit',function(e){e.preventDefault();err.style.display='none';
+    var g=function(id){return document.getElementById(id)};
+    if(!g('fn-vn').value.trim()||!g('fn-nn').value.trim())return fail('Bitte gib deinen Vor- und Nachnamen an.');
+    if(!/^[+0-9 ()\/-]{6,}$/.test(g('fn-tel').value.trim()))return fail('Bitte gib eine gültige Telefonnummer an.');
+    if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(g('fn-mail').value.trim()))return fail('Bitte gib eine gültige E-Mail-Adresse an.');
+    if(!g('fn-call').checked)return fail('Damit ich mich melden darf, brauche ich dein Häkchen bei der Kontakt-Erlaubnis.');
+    if(!g('fn-ds').checked)return fail('Bitte bestätige, dass du die Datenschutzerklärung gelesen hast.');
+    if(!ENDPOINT)return fail('Das Formular ist gerade noch nicht verbunden. Schreib mir bitte kurz per WhatsApp: 0172 9913891.');
+    var d=new FormData(f);
+    d.append('ziel',ans.ziel||'');d.append('beruf',ans.beruf||'');d.append('einkommen',ans.einkommen||'');d.append('eigenkapital',ans.eigenkapital||'');d.append('start',ans.start||'');
+    d.append('einwilligung_text',g('fn-call-txt').textContent.trim());
+    d.append('einwilligung_zeitpunkt',new Date().toISOString());
+    d.append('einwilligung_quelle',location.href);
+    d.append('_subject','Neue Anfrage immostressfrei: '+g('fn-vn').value.trim()+' '+g('fn-nn').value.trim());
+    var btn=g('fn-send');btn.disabled=true;btn.textContent='Wird gesendet …';
+    fetch(ENDPOINT,{method:'POST',body:d,headers:{'Accept':'application/json'}}).then(function(r){
+      if(!r.ok)throw 0;g('fn-name').textContent=g('fn-vn').value.trim();show(N);f.scrollIntoView({behavior:'smooth',block:'start'});
+    }).catch(function(){fail('Das hat leider nicht geklappt. Versuch es bitte noch einmal oder schreib mir per WhatsApp: 0172 9913891.')})
+    .finally(function(){btn.disabled=false;btn.textContent='Einschätzung anfordern'});
+  });
+  show(0);
+})();
+</script>
 
 <style>
 .book{border-radius:32px;padding:clamp(28px,5vw,52px);background:linear-gradient(150deg,#c8641c,#7a3a10);color:#fff;display:grid;gap:28px}
