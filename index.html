@@ -198,7 +198,7 @@ h1,h2,h3{margin:0;letter-spacing:-.025em;line-height:1.06;text-wrap:balance}p{ma
   const t=document.getElementById('hub-t'),s=document.getElementById('hub-s'),c=document.getElementById('dcap');
   const set=ok=>{
     d.classList.toggle('ok',ok);a.setAttribute('aria-pressed',!ok);b.setAttribute('aria-pressed',ok);
-    t.textContent=ok?'Verwaltung':'Du';s.textContent=ok?'Domicil, im eigenen Haus':'kümmerst dich um alles';
+    t.textContent=ok?'Verwaltung':'Du';s.textContent=ok?'durch Domicil':'kümmerst dich um alles';
     c.innerHTML=ok?'Die Verwaltung übernimmt alle fünf.<span>Bei dir kommt an: die Mietausschüttung und der Überblick per App.</span>':'Fünf Baustellen, eine Person: du.<span>So sieht eine vermietete Wohnung aus, wenn du sie selbst verwaltest.</span>';
   };
   a.addEventListener('click',()=>set(false));b.addEventListener('click',()=>set(true));set(true);
