@@ -261,7 +261,7 @@ h1,h2,h3{margin:0;letter-spacing:-.025em;line-height:1.06;text-wrap:balance}p{ma
     d.append('_subject','Neue Anfrage immostressfrei: '+g('fn-vn').value.trim()+' '+g('fn-nn').value.trim());
     var btn=g('fn-send');btn.disabled=true;btn.textContent='Wird gesendet …';
     fetch(ENDPOINT,{method:'POST',body:d,headers:{'Accept':'application/json'}}).then(function(r){
-      if(!r.ok)throw 0;g('fn-name').textContent=g('fn-vn').value.trim();show(N);f.scrollIntoView({behavior:'smooth',block:'start'});
+      if(!r.ok)throw 0;g('fn-name').textContent=g('fn-vn').value.trim();if(window.goatcounter&&goatcounter.count)goatcounter.count({path:location.host+'/check-formular-gesendet',event:true});show(N);f.scrollIntoView({behavior:'smooth',block:'start'});
     }).catch(function(){fail('Das hat leider nicht geklappt. Versuch es bitte noch einmal oder schreib mir per WhatsApp: 0172 9913891.')})
     .finally(function(){btn.disabled=false;btn.textContent='Einschätzung anfordern'});
   });
@@ -790,6 +790,19 @@ $$(C.live||'').forEach(function(i){
   i.addEventListener('blur',function(){upd(true)});
 });
 })();
+</script>
+<script>window.goatcounter={path:function(p){return location.host+p}}</script>
+<script data-goatcounter="https://saschaurban-finanzmakler.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>
+document.addEventListener('click',function(e){
+  var a=e.target.closest('a[href]'); if(!a||!window.goatcounter||!goatcounter.count) return;
+  var h=a.href, ev=null;
+  if(h.indexOf('wa.me/')>-1) ev='whatsapp-klick';
+  else if(h.indexOf('zeeg.me/')>-1) ev='termin-klick';
+  else if(h.indexOf('tel:')===0) ev='anruf-klick';
+  else if(h.indexOf('instagram.com/')>-1) ev='instagram-klick';
+  if(ev) goatcounter.count({path:location.host+'/'+ev,event:true});
+});
 </script>
 </body>
 </html>

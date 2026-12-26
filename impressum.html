@@ -42,5 +42,18 @@ Das Register ist einsehbar unter <a href="https://www.vermittlerregister.info" t
 <p>Sascha Urban, Anschrift wie oben</p>
 </main>
 <footer><a href="/">Startseite</a><a href="datenschutz.html">Datenschutz</a></footer>
+<script>window.goatcounter={path:function(p){return location.host+p}}</script>
+<script data-goatcounter="https://saschaurban-finanzmakler.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>
+document.addEventListener('click',function(e){
+  var a=e.target.closest('a[href]'); if(!a||!window.goatcounter||!goatcounter.count) return;
+  var h=a.href, ev=null;
+  if(h.indexOf('wa.me/')>-1) ev='whatsapp-klick';
+  else if(h.indexOf('zeeg.me/')>-1) ev='termin-klick';
+  else if(h.indexOf('tel:')===0) ev='anruf-klick';
+  else if(h.indexOf('instagram.com/')>-1) ev='instagram-klick';
+  if(ev) goatcounter.count({path:location.host+'/'+ev,event:true});
+});
+</script>
 </body>
 </html>
